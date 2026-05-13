@@ -1,0 +1,12 @@
+# Dependências mínimas
+pdfplumber>=0.10
+openpyxl>=3.1
+
+# Opcionais — para OCR via Tesseract (se preferir ao LLM)
+# pdf2image>=1.16
+# pytesseract>=0.3
+
+# Opcionais — para extração estruturada via LLM com visão
+# anthropic>=0.30        # se for usar Claude
+# openai>=1.0            # se for usar GPT-4o
+# google-generativeai    # se for usar Gemini
